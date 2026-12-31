@@ -1,3 +1,5 @@
+<a href="https://pepemacedo.github.io"><picture><source media="(max-width: 600px)" srcset="assets/capa-celular.webp"><img src="assets/capa.webp" width="100%" alt="Capa do projeto hub-de-leitura-teste-ui, com link para o meu portfólio"></picture></a>
+
 # Hub de Leitura: testes de UI com Cypress
 
 Testes automatizados de **Contato, Login, Cadastro e Catálogo** do site Hub de Leitura, feitos durante o curso de Qualidade de Software da EBAC.
