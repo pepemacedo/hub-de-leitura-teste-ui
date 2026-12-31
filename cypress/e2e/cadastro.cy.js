@@ -7,9 +7,10 @@ describe("Funcionalidade: Cadastro no Hub de leitura", () => {
   });
 
   it("Deve fazer cadastro com sucesso, usando função JavaScript", () => {
+    let email = `teste${Date.now()}@teste.com`;
     cy.get("#name").type("Pedro Macedo");
     cy.get("#email").type(email);
-    cy.get("#phone").type("11943562100");
+    cy.get("#phone").type("11987654321");
     cy.get("#password").type("123456");
     cy.get("#confirm-password").type("123456");
     cy.get("#terms-agreement").click();
@@ -34,7 +35,7 @@ describe("Funcionalidade: Cadastro no Hub de leitura", () => {
     cy.get("#user-name").should("contain", nome);
   });
 
-it.only("Deve fazer cadastro com sucesso, usando custom commands", () => {
+it("Deve fazer cadastro com sucesso, usando custom commands", () => {
   let nome = faker.person.fullName();
   let email = `teste${Date.now()}@teste.com`;
 
