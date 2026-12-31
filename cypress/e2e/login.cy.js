@@ -17,7 +17,7 @@ describe("Funcionalidade: Login", () => {
   cy.login('usuario@teste.com', 'user123')
   }); 
 
-  it.only('deve fazer login com sucesso com conta admin - custom command', () => {
+  it('deve fazer login com sucesso com conta admin - custom command', () => {
     cy.login('admin@biblioteca.com', 'admin123')
   });
   

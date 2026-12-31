@@ -7,7 +7,7 @@ describe("Funcionalidade: Contato", () => {
   it("Deve preencher formulário de contato com sucesso", () => {
     
     cy.get('[name="name"]').type("Pedro");
-    cy.get('[name="email"]').type("pedromacedo@gmail.com");
+    cy.get('[name="email"]').type("pedro@example.com");
     cy.get('[name="subject"]').select("Parcerias");
     cy.get('[name="message"]').type(
       "Olá, gostaria de fazer uma parceria com vocês.",
@@ -20,7 +20,7 @@ describe("Funcionalidade: Contato", () => {
   it("Deve validar mensagem de erro enviar sem preencher nome", () => {
     
     cy.get('[name="name"]').clear();
-    cy.get('[name="email"]').type("pedromacedo@gmail.com");
+    cy.get('[name="email"]').type("pedro@example.com");
     cy.get('[name="subject"]').select("Parcerias");
     cy.get('[name="message"]').type(
       "Olá, gostaria de fazer uma parceria com vocês.",
@@ -51,7 +51,7 @@ describe("Funcionalidade: Contato", () => {
 it("Deve validar mensagem de erro enviar sem selecionar o assunto", () => {
   
   cy.get('[name="name"]').type("Pedro");
-  cy.get('[name="email"]').type("pedromacedo@gmail.com");
+  cy.get('[name="email"]').type("pedro@example.com");
   //cy.get('[name="subject"]').select("Parcerias");
   cy.get('[name="message"]').type(
     "Olá, gostaria de fazer uma parceria com vocês.",
@@ -66,7 +66,7 @@ it("Deve validar mensagem de erro enviar sem selecionar o assunto", () => {
 it("Deve validar mensagem de erro enviar sem preencher a mensagem", () => {
   
   cy.get('[name="name"]').type("Pedro");
-  cy.get('[name="email"]').type("pedromacedo@gmail.com");
+  cy.get('[name="email"]').type("pedro@example.com");
   cy.get('[name="subject"]').select("Parcerias");
   cy.get('[name="message"]').clear();
   cy.get("#btn-submit").click();
